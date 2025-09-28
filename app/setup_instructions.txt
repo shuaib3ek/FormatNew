@@ -1,0 +1,47 @@
+# -------------------------------
+# Step 1. Go to your project folder
+# -------------------------------
+cd /path/to/FormatProfiles-clean
+
+# -------------------------------
+# Step 2. Create virtual environment (Python 3.11 recommended)
+# -------------------------------
+python3.11 -m venv .venv
+
+# Activate the virtual environment
+source .venv/bin/activate
+
+# -------------------------------
+# Step 3. Upgrade pip
+# -------------------------------
+pip install --upgrade pip
+
+# -------------------------------
+# Step 4. Install dependencies
+# -------------------------------
+pip install --force-reinstall -r requirements.txt
+
+# -------------------------------
+# Step 5. Set your OpenAI API Key
+# -------------------------------
+# Temporary for this session:
+export OPENAI_API_KEY="sk-your-real-api-key"
+
+# To make permanent, add this line to ~/.zshrc:
+# export OPENAI_API_KEY="sk-your-real-api-key"
+# Then reload:
+# source ~/.zshrc
+
+# -------------------------------
+# Step 6. Run FastAPI server
+# -------------------------------
+uvicorn main:app --reload
+
+# -------------------------------
+# Step 7. Test the API
+# -------------------------------
+# Open Swagger docs in your browser:
+# http://127.0.0.1:8000/docs
+
+# Or test with curl:
+curl -X POST "http://127.0.0.1:8000/format-profile"   -F "file=@/Users/shuaib/Documents/Yash.docx"   --output profile.pdf

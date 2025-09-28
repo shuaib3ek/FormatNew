@@ -1,0 +1,37 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# --- Virtual environment ---
+.venv/
+env/
+venv/
+ENV/
+
+# --- Jupyter / IPython ---
+.ipynb_checkpoints/
+
+# --- IDE / Editors ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- Logs & Debug ---
+*.log
+debug_text.txt
+debug_output.html
+
+# --- Node / Railway CLI ---
+.nvm/
+node_modules/

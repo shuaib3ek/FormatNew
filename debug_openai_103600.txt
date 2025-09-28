@@ -1,0 +1,25 @@
+{
+  "Full_Name": "Sahil G",
+  "Professional_Summary": "Experienced Data Scientist with 5+ years of expertise in machine learning, big data, and cloud-based AI solutions. Proven ability to build predictive models, automate pipelines, and derive actionable insights. Skilled in AWS, Azure, Databricks, and end-to-end project delivery. Also a seasoned corporate trainer, helping professionals adopt AI/ML and data engineering tools through real-world, hands-on learning.",
+  "Work_Experience": [
+    "Data Scientist – GeeksforGeeks | Sep 2023 – Present: Built a recommendation engine, boosting engagement by 30%. Developed GenAI models for personalized learning. Scaled real-time pipelines, improving efficiency by 25%.",
+    "Freelance Data Scientist – US Clients | Feb 2019 – Aug 2023: Delivered predictive models and dashboards for multiple industries. Built ETL pipelines using Databricks and Azure for real-time analytics.",
+    "Big Data Consultant – UNext Learning | Aug 2022 – Jul 2023: Led trainings in data engineering and cloud deployments. Developed analytics solutions for Deloitte, Bajaj Finserv.",
+    "Data Scientist – SRIT India | Apr 2021 – Dec 2022: NLP-based news analysis and content recommendations for Ritam News App.",
+    "Data Engineer – Bickert Management (Canada) | Apr 2020 – Apr 2021: Migrated enterprise data to cloud with Hadoop/Spark, optimized pipelines.",
+    "Data Scientist – Berkeley Gains | May 2019 – Mar 2020: Created stock rule based prediction models with 80%+ accuracy using time-series ML."
+  ],
+  "Training_Experience": [
+    "AI/ML Corporate Trainer – AWS & Data Science | Various Clients | 2023 – Present: Conducted corporate trainings on AWS AI/ML services such as SageMaker, Textract, Rekognition, Comprehend, Lex, Polly, and Forecast, GLUE, S3. Led hands-on sessions on AI-powered Loan Processing System using SageMaker, Textract, and Lex. RAG Search Systems with Amazon Kendra and LangChain. Conversational AI using Amazon Lex integrated with Lambda and Polly. Delivered training to 1000+ professionals across sectors including BFSI, healthcare, and edtech."
+  ],
+  "Skill_Set": {
+    "Programming": ["Python", "SQL", "PySpark"],
+    "ML/AI": ["Scikit-learn", "XGBoost", "TensorFlow", "Transformers"],
+    "Cloud": ["AWS (SageMaker, Textract, Lex, Rekognition)", "Azure", "Databricks"],
+    "Data Engineering": ["ETL", "Apache Spark", "Azure Data Factory"],
+    "Visualization": ["Power BI", "Dashboards"],
+    "GenAI": ["LangChain", "GPT Models", "Bedrock basics"]
+  },
+  "Certifications": [],
+  "Clients": ["GeeksforGeeks", "UNext Learning", "Deloitte", "Bajaj Finserv", "Bickert Management", "Berkeley Gains"]
+}
